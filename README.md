@@ -1,6 +1,6 @@
 # Programação em Python
 Grupo de programação
-Demonstração  Pratica de execicios de Python.
+Demonstração Pratica de execicios de Python.
 .
 GRUPO Nº2
 INTEGRANTES DO GRUPO
